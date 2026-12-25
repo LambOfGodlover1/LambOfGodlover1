@@ -11,6 +11,7 @@
 <br>
 <p>
 (If you were to ever look for me on PonyTown I mainly stay in the Bakery in a oc named Jezebel-I have a gas mask on- if not! im at docks so just run around saying uh idk lamb of god)
+  
 (some of my hobbies are playing guitar,skating,drawing and listening to music XD!)
 
 (Some people that I wish to not interact with me are Pedos,Creeps,Homophobics,Transphobics or anyone that harms others/don't like when others express themselves!)
